@@ -1,7 +1,7 @@
 # Drivefolio Legal Documents
 
 このリポジトリは、iOS アプリ **Drivefolio** に関する法務文書を公開するためのものです。  
-利用規約およびプライバシーポリシーを GitHub Pages を通じて一般公開しています。
+GitHub Pages を通じて一般公開しています。
 
 ---
 
@@ -9,6 +9,7 @@
 
 - [利用規約 (Terms of Service)](https://kengo-dev.github.io/drivefolio-legal/terms)  
 - [プライバシーポリシー (Privacy Policy)](https://kengo-dev.github.io/drivefolio-legal/privacy)
+- [サポート (Support)](https://kengo-dev.github.io/drivefolio-legal/support)
 
 ---
 
@@ -19,7 +20,7 @@ App Store 審査およびユーザーがアプリ利用前に確認できるよ�
 ---
 
 ## 🛠 運用
-- ドキュメントは Markdown (`terms.md`, `privacy.md`) で管理しています。
+- ドキュメントは Markdown (`terms.md`, `privacy.md`, `support.md`) で管理しています。
 - `main` ブランチに push された内容が自動的に GitHub Pages に反映されます。
 - 必要に応じて文言の更新を行い、更新日時を明記してください。
 
