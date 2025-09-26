@@ -29,4 +29,4 @@ App Store 審査およびユーザーがアプリ利用前に確認できるよ�
 ## 📬 お問い合わせ
 本アプリに関するお問い合わせは以下までお願いします。  
 
-E-mail: kng.pa3362@gmail.com
+E-mail: drivefolio.app@gmail.com
