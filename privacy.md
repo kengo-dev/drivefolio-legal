@@ -33,7 +33,7 @@
 
 ## 第7条（お問い合わせ）
 本ポリシーに関するお問い合わせは、以下の窓口までお願いいたします。  
-E-mail: kng.pa3362@gmail.com
+E-mail: drivefolio.app@gmail.com
 
 ---
 
